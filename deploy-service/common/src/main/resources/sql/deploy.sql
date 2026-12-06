@@ -94,6 +94,7 @@ CREATE TABLE IF NOT EXISTS deploys (
     PRIMARY KEY   (deploy_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 CREATE INDEX deploy_env_idx ON deploys (env_id);
+CREATE INDEX deploy_env_start_date_idx ON deploys (env_id, start_date);
 CREATE INDEX deploy_build_idx ON deploys (build_id);
 
 CREATE TABLE IF NOT EXISTS hotfixes (
